@@ -1,0 +1,71 @@
+/* ==========================================================
+   FONTES DO PROJECTO — ETIQUETA ANGOLA
+   ==========================================================
+   Fontes:
+     • Black Mango  → títulos, destaques
+     • Flexo        → corpo de texto, descrições
+
+   INSTRUÇÕES:
+   1. Coloque os ficheiros .woff2 ou .otf nesta pasta:
+        src/assets/fonts/
+   2. Descomente os blocos @font-face abaixo.
+   3. Ajuste os nomes dos ficheiros se necessário.
+   ========================================================== */
+
+/* --- BLACK MANGO ---
+@font-face {
+  font-family: "Black Mango";
+  src: url("./BlackMango-Regular.woff2") format("woff2"),
+       url("./BlackMango-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Black Mango";
+  src: url("./BlackMango-Bold.woff2") format("woff2"),
+       url("./BlackMango-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Black Mango";
+  src: url("./BlackMango-Italic.woff2") format("woff2"),
+       url("./BlackMango-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+--- FIM BLACK MANGO --- */
+
+/* --- FLEXO ---
+@font-face {
+  font-family: "Flexo";
+  src: url("./Flexo-Regular.woff2") format("woff2"),
+       url("./Flexo-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Flexo";
+  src: url("./Flexo-Medium.woff2") format("woff2"),
+       url("./Flexo-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Flexo";
+  src: url("./Flexo-Bold.woff2") format("woff2"),
+       url("./Flexo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+--- FIM FLEXO --- */
